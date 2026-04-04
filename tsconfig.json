@@ -6,10 +6,6 @@
     "forceConsistentCasingInFileNames": true,
     "isolatedModules": true,
     "skipLibCheck": true,
-    "strict": true,
-    "paths": {
-      "@shared": ["./packages/shared/src/index"],
-      "@shared/*": ["./packages/shared/src/*"]
-    }
+    "strict": true
   }
 }

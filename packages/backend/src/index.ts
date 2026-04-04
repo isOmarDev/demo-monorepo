@@ -1,3 +1,3 @@
-import { greet } from '@shared';
+import { hi } from '@repo/shared';
 
-console.log(greet('omar'));
+console.log(hi('da'));

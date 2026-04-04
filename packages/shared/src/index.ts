@@ -5,3 +5,7 @@ export const greet = (name: string) => {
 export const hello = (name: string) => {
   return `Hello, ${name}`;
 };
+
+export const hi = (name: string) => {
+  return `Hello, ${name}`;
+};
