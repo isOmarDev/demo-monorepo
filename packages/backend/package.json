@@ -2,8 +2,8 @@
   "name": "@repo/backend",
   "version": "1.0.0",
   "scripts": {
-    "dev": "ts-node src/index.ts",
-    "build": "tsc"
+    "dev": "tsx src/index.ts",
+    "build": "tsc && tsc-alias"
   },
   "dependencies": {
     "@repo/shared": "*"

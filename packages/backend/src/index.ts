@@ -1,3 +1,3 @@
-// import { greet } from '@repo/shared';
+import { greet } from '@shared';
 
-// console.log(greet('omar'));
+console.log(greet('omar'));
