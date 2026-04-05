@@ -1,3 +1,5 @@
+export * from './utils';
+
 export const greet = (name: string) => {
   return `Hello, ${name}`;
 };
